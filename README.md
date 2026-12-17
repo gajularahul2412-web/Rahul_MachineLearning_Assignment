@@ -6,8 +6,8 @@ Two Jupyter notebooks, one co-written with ChatGPT and one with Claude, that cle
 
 | File | Purpose |
 |---|---|
-| 25036293_chatgpt.ipynb | ChatGPT-built classifier pipeline |
-| 25036293_claude.ipynb | Claude-built classifier pipeline |
+| 25036293_chatgpt_code.ipynb | ChatGPT-built classifier pipeline |
+| 25036293_claude_code.ipynb | Claude-built classifier pipeline |
 
 
 ## What the code does
